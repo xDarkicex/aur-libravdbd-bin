@@ -18,8 +18,8 @@ source_aarch64=("libravdbd-linux-aarch64::https://github.com/xDarkicex/homebrew-
 source=("provision.sh::https://github.com/xDarkicex/homebrew-openclaw-libravdb-memory/releases/download/v${pkgver}/provision.sh"
         "nomic-embed-text-v1.5.Q8_0.gguf::https://huggingface.co/nomic-ai/nomic-embed-text-v1.5-GGUF/resolve/main/nomic-embed-text-v1.5.Q8_0.gguf")
 
-sha256sums_x86_64=('afb61fd8ae18905b70fdff607bd143c4c4f56a058b586c47a232c12bad25368f')
-sha256sums_aarch64=('8d6282360785e73e5d474648723406c207136ad4da6b6efbed9d12df2830f5c7')
+sha256sums_x86_64=('217ffb1daa27b3668d3bdae6d91ffe743923824858523e6c841b88fd468f3c25')
+sha256sums_aarch64=('4b6dbeb514396b01ae4a8d22ff489656b6a2cb472d53e9cd6426fc9f999853cd')
 sha256sums=('297b24e979de3fc70cda1dbdf3c47403c0ac178a7d1d1f402e8debb978b9d758'
             '3e24342164b3d94991ba9692fdc0dd08e3fd7362e0aacc396a9a5c54a544c3b7')
 
