@@ -4,7 +4,7 @@
 # provision.sh after install to download them.
 
 pkgname=libravdbd-bin
-pkgver=1.9.37-beta.2
+pkgver=1.9.37-beta.3
 pkgrel=1
 pkgdesc="AI-native vector database daemon with ML embeddings (prebuilt binary)"
 arch=('x86_64' 'aarch64')
@@ -18,8 +18,8 @@ source_aarch64=("libravdbd-linux-aarch64::https://github.com/xDarkicex/homebrew-
 source=("provision.sh::https://github.com/xDarkicex/homebrew-openclaw-libravdb-memory/releases/download/v${pkgver}/provision.sh"
         "nomic-embed-text-v1.5.Q8_0.gguf::https://huggingface.co/nomic-ai/nomic-embed-text-v1.5-GGUF/resolve/main/nomic-embed-text-v1.5.Q8_0.gguf")
 
-sha256sums_x86_64=('fc54d484b6a58fa740683f923d3b0f6cc1fc072ab2b62bd9d234ae07240de9b5')
-sha256sums_aarch64=('fc5dc08f96dd5bbf5efb3bbcc36922687b7f53567f69f8cc1b9145825f0dc8cc')
+sha256sums_x86_64=('0b05e3ec4391e745955a5ea199fe110964ce342ac0c853db3f63e09db2cc5045')
+sha256sums_aarch64=('b6d4f9bc3a2e88b4f7d91964eaf5484aa2146c71ab62c9f12f04417b0dd20f5c')
 sha256sums=('ef33815ed9f072a9a054f1126e48853fee7f93e2d77b448f358aa940e94068e9'
             '3e24342164b3d94991ba9692fdc0dd08e3fd7362e0aacc396a9a5c54a544c3b7')
 
